@@ -1,0 +1,4 @@
+interface:
+  display_name: "WarehouseMania Puzzle Designer"
+  short_description: "Pitch puzzles using existing WarehouseMania actors"
+  default_prompt: "Use $warehouse-puzzles to pitch three distinct rooms using only existing actors and level edits."
