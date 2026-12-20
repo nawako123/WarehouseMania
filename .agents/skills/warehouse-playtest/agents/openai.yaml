@@ -1,0 +1,4 @@
+interface:
+  display_name: "WarehouseMania Puzzle Playtester"
+  short_description: "Time puzzle runs and report difficulty and choke points"
+  default_prompt: "Use $warehouse-playtest to test the selected puzzle, verify completion and report timings, difficulty, choke points and improvements."
